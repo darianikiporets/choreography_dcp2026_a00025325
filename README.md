@@ -56,14 +56,14 @@ Python 3.
 
 ##Menu options
 | Option | Function |
-|---|---|---|---|
-| `1` | display average creativity rating and session duration |
-| `2` | find choreography sessions by date |
-| `3` | display averages grouped by location, music or dance genre | 
-| `4` | choose a graph | 
-| `5` | add new choreography session | 
-| `6` | delete existing session |
-| `7` | exit |
+|---|---|
+| 1 | Display average creativity rating and session duration |
+| 2 | Find choreography sessions by date |
+| 3 | Display averages grouped by location, music or music genre |
+| 4 | Choose a graph |
+| 5 | Add a new choreography session |
+| 6 | Delete an existing session |
+| 7 | Exit |
 ## How it works?
 1. Data loading
 The program reads the CSV file using csv.DictReader. Each row is checked before being inserted into the database.
