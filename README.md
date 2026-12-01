@@ -13,9 +13,12 @@ The project aims to investigate my personal choreography creation process and ex
 
 The main research questions are:
 
-1. Do I spend more time creating choreography when listening to music or when working in silence?
-2. Does the number of new dance movements or sequences differ between sessions with music and sessions without music?
-3. Is my self-rated creativity associated with the duration of a choreography session?
+1) Which location has the highest number of choreography sessions?
+2) Does the use of music relate to the creativity rating?
+3) Which dance genres have the highest average creativity ratings?
+4) Which days of the week have the highest average number of ideas created?
+5) Is there a relationship between session duration and the number of ideas created?
+6) How does the number of ideas created per hour differ between locations?
 
 These questions will guide the data collection and analysis. The conclusions will be based on the observations collected throughout the semester.
 
@@ -42,31 +45,93 @@ Missing observations will not be invented or reconstructed later.
 Data types, missing values and invalid values will be checked when the data is loaded into the database.
 
 ## Description of the Project
-
-The aim of this project is to investigate how the presence or absence of music relates to the time I spend creating choreography.
-
-Choreography creation can involve experimenting with movements, connecting sequences, repeating ideas and developing new combinations. Music may influence this process, but the effect may differ between sessions.
-I will collect original data from my own choreography sessions. I will record the duration of each session, whether music was used, the music genre where applicable, the location and the number of new ideas created.
-The dataset will initially be stored in a CSV file in the repository.
-The project will focus on my personal experience rather than attempting to generalise the findings to all dancers.
+The project focuses on collecting and analysing my own choreography practice data.
+The main purpose is to investigate how different factors such as session duration,music,location and day of the week relate to the number of ideas created and my personal creativity ratings.
+Collected data is stored in csv file and loaded into sqlite db using python. sql queries are used to explore the dataset while pandas is used for further analysis. Mathplotlib is used to create graphs that help visualise patterns in the data. The project includes a menu that allows the user to view sessions,search by date, add new sessions, delete existing ones, and display graphs as well.
 
 ## Instructions for Use
+#Requirements:
+Python 3.
+(pandas,matplotlib,csv,datetime)
 
-### Current Status
+###Menu options
+| Option | Function |
+|---|---|---|---|
+| `1` | display average creativity rating and session duration |
+| `2` | find choreography sessions by date |
+| `3` | display averages grouped by location, music or dance genre | 
+| `4` | choose a graph | 
+| `5` | add new choreography session | 
+| `6` | delete existing session |
+| `7` | exit |
+### How it works?
+1. Data loading
+The program reads the CSV file using csv.DictReader. Each row is checked before being inserted into the database.
 
-This repository is currently at the proposal and data collection stage. 
+2. Data validation
+The validate_row() function checks:
 
-### Planned Setup
+Date format and whether the date is in the future.
+Whether duration is a positive integer.
+Whether music is recorded as yes or no.
+Whether genre and location fields are filled in.
+Whether the number of ideas is a non-negative integer.
+Whether the creativity rating is between 0 and 10.
+Invalid rows are not inserted into the database. Days without a session are counted separately.
 
-Python 3 is required. 
+4. Database
+SQLite is used to store valid choreography sessions. SQL queries use SELECT, WHERE, GROUP BY, COUNT(), AVG() and ORDER BY to retrieve and summarise information.
+The CSV file is the main source of data. The database is cleared and reloaded from the CSV when the program starts.
 
-## How It Works
+4. Pandas analysis
+Pandas loads the SQL table into a DataFrame.
 
-The planned application will consist of the following stages.
+The analysis includes:
 
-1. **Data collection:** Record each choreography session manually in `choreography_data.csv`.
-2. **Data validation:** Check dates, numeric values, categorical values and missing observations.
-3. **Database storage:** Import the CSV records into an SQLite table.
-etc
+Calculating average session duration and creativity ratings.
+Counting sessions by location and music genre using value_counts().
+Grouping sessions by location, music and genre using groupby().
+Filtering sessions based on duration.
+Converting dates into datetime values.
+Calculating ideas created per hour.
+Extracting weekdays from session dates.
+
+5. Data visualisation
+
+Matplotlib is used to create six graphs:
+
+Average creativity rating by genre (bar chart).
+Ideas created over time (line chart).
+Average ideas created by weekday (bar chart).
+Distribution of creativity ratings (histogram).
+Ideas created and creativity rating (scatter plot).
+Comparison of session counts and average creativity ratings by genre (two bar charts using subplots).
+The graphs can be selected from the interactive menu and are saved as PNG files.
 
 ## Findings
+The analysis of the collected observations shows several interesting patterns:
+
+Location: Home is the most frequently recorded location. However, sessions at F2Centre are generally much longer and have a higher average number of ideas per session.
+
+Ideas per hour: Home sessions have a higher average number of ideas per hour than F2Centre sessions. This may partly be related to the shorter duration of home sessions.
+
+Music: Sessions recorded with music have a slightly higher average creativity rating than sessions without music. However, the difference is small and does not demonstrate that music causes higher creativity.
+
+Music genre: Pop has a higher average creativity rating than the other categories with multiple observations in the current dataset. Hip-hop is the most frequently recorded category.
+
+Weekdays: Saturday, Monday and Friday show relatively high average numbers of ideas per session in the collected observations.
+
+Session duration: Longer sessions often contain more ideas, but duration alone does not explain the creativity rating.
+
+##What I'm most proud of:
+I am most proud of collecting my own data based on something I regularly do and turning it into a working data analysis project. I also like that the project includes the complete process: collecting observations, validating the data, storing it in a database, analysing it and presenting the results through graphs. Another part I am proud of is the interactive menu, because it allows the user to explore the data and add or delete sessions instead of only displaying fixed results.
+
+##What I learned
+During this assignment, I learned how to work with CSV files and SQLite databases together.
+I improved my understanding of SQL queries, especially GROUP BY, COUNT() and AVG().
+I also learned how to use Pandas to analyse a dataset, filter rows, group values and create new calculated columns.
+Using Matplotlib helped me understand how different types of graphs can reveal patterns that are not immediately obvious when looking at raw data.
+Most importantly, I learned how to work with my own collected data and how to turn observations into meaningful questions and findings.
+
+##AI assistance
+ChatGPT was used to help review and debug parts of the Python code, explain programming concepts and assist me with README documentation. All dataset observations were collected manually by me. I reviewed the suggested changes and am responsible for understanding and presenting the final project.
