@@ -1,10 +1,11 @@
-# Choreography Creation: Music vs Silence
-
+# Choreography creation practice
+# Data Analysis
 ## Assignment Brief
 
 This project is part of the Data Centric Programming module. It involves collecting an original dataset through personal observation, storing and validating the data, analysing it with Python, and developing an interactive application to explore the results.
 
 The dataset for this project will be collected manually. No downloaded, scraped, AI-generated, or retrospectively estimated data will be used.
+
 
 ## Questions
 
@@ -20,8 +21,7 @@ These questions will guide the data collection and analysis. The conclusions wil
 
 ## Data Dictionary
 
-Each row in the dataset will represent one choreography creation session. If I have multiple sessions on the same day, each session will be recorded separately.
-
+The dataset was collected through my personal observations of my choreography practice between 24th of October and 1st of December. Each row represents a choreography session or a day when no session took place. The data was recorder manually. 
 | Column | Data type | Description | Measurement method |
 |---|---|---|---|
 | `date` | DATE | Date of the session | Recorded on the day of the session |
@@ -32,6 +32,7 @@ Each row in the dataset will represent one choreography creation session. If I h
 | `ideas_created` | INTEGER | Number of new movements or sequences created | Counted using a consistent counting rule |
 | `creativity_rating` | INTEGER | Subjective creativity rating from 1 to 5 | Self-assessed immediately after the session |
 
+Days without choreography sessions have been recorded in the csv using 'none' values. These records are skipped when the database is loaded because they don't represent actual sessions.
 ### Data Collection Rules
 I will record each session on the day it takes place.
 I will measure session duration using my phone.
