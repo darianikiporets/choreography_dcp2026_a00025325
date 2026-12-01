@@ -54,7 +54,7 @@ Collected data is stored in csv file and loaded into sqlite db using python. sql
 Python 3.
 (pandas,matplotlib,csv,datetime)
 
-##Menu options
+## Menu options
 | Option | Function |
 |---|---|
 | 1 | Display average creativity rating and session duration |
@@ -123,15 +123,15 @@ Weekdays: Saturday, Monday and Friday show relatively high average numbers of id
 
 Session duration: Longer sessions often contain more ideas, but duration alone does not explain the creativity rating.
 
-#What I'm most proud of:
+## What I'm most proud of:
 I am most proud of collecting my own data based on something I regularly do and turning it into a working data analysis project. I also like that the project includes the complete process: collecting observations, validating the data, storing it in a database, analysing it and presenting the results through graphs. Another part I am proud of is the interactive menu, because it allows the user to explore the data and add or delete sessions instead of only displaying fixed results.
 
-#What I learned
+## What I learned
 During this assignment, I learned how to work with CSV files and SQLite databases together.
 I improved my understanding of SQL queries, especially GROUP BY, COUNT() and AVG().
 I also learned how to use Pandas to analyse a dataset, filter rows, group values and create new calculated columns.
 Using Matplotlib helped me understand how different types of graphs can reveal patterns that are not immediately obvious when looking at raw data.
 Most importantly, I learned how to work with my own collected data and how to turn observations into meaningful questions and findings.
 
-#AI assistance
+## AI assistance
 ChatGPT was used to help review and debug parts of the Python code, explain programming concepts and assist me with README documentation. All dataset observations were collected manually by me. I reviewed the suggested changes and am responsible for understanding and presenting the final project.
