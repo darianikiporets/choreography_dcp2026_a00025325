@@ -119,18 +119,17 @@ The graphs can be selected from the interactive menu and are saved as PNG files.
 
 ## Findings
 The analysis of the collected observations shows several interesting patterns:
+1. Location. Home is the most frequent location with 23 sessions, followed by F2Centre with 10. Competitions and hotel have one session each, so they cannot be compared with the others. F2Centre sessions are much longer (about 222 minutes on average vs about 34 at home) and have more ideas per session (11.3 vs 3.6).
 
-Location: Home is the most frequently recorded location. However, sessions at F2Centre are generally much longer and have a higher average number of ideas per session.
+2. Music and creativity. Sessions with music have an average rating of 4.18 (28 sessions) and sessions without music 3.71 (7 sessions). The difference is small and the "no music" group is tiny, so this does not show that music causes higher creativity. Note that four "no music" rows have a genre filled in (see Limitations).
 
-Ideas per hour: Home sessions have a higher average number of ideas per hour than F2Centre sessions. This may partly be related to the shorter duration of home sessions.
+3. Genre. Pop has the highest average rating (7.5, 4 sessions). Hip-hop is the most frequent genre (12 sessions) with an average of 3.42. "Different" (1 session) has a rating of 8, and "mixed" (2 sessions) has 5.5, but both have too few sessions to draw conclusions.
 
-Music: Sessions recorded with music have a slightly higher average creativity rating than sessions without music. However, the difference is small and does not demonstrate that music causes higher creativity.
+4. Weekdays. Saturday (10.7, 3 sessions), Monday (10.0, 7 sessions) and Friday (9.8, 5 sessions) have the highest average number of ideas per session. These days also contain most of the long F2Centre sessions and the competition day, so weekday and location are mixed together.
 
-Music genre: Pop has a higher average creativity rating than the other categories with multiple observations in the current dataset. Hip-hop is the most frequently recorded category.
+5. Duration and ideas. The correlation between duration and ideas created is about 0.56, a moderate positive relationship: longer sessions tend to produce more ideas. It is far from perfect, since 240-minute sessions range from 3 to 27 ideas. Duration and rating are only weakly related (about 0.23), and ideas and rating are more strongly related (about 0.67).
 
-Weekdays: Saturday, Monday and Friday show relatively high average numbers of ideas per session in the collected observations.
-
-Session duration: Longer sessions often contain more ideas, but duration alone does not explain the creativity rating.
+6. Ideas per hour. Home sessions produce more ideas per hour than F2Centre sessions. Averaging the rate per session gives 8.5 at home vs 3.1 at F2Centre. Pooling (total ideas divided by total hours) gives 6.4 vs 3.0. The conclusion is the same, but very short sessions (7 to 15 minutes) inflate the first method.
 
 ## What I'm most proud of:
 I am most proud of collecting my own data based on something I regularly do and turning it into a working data analysis project. I also like that the project includes the complete process: collecting observations, validating the data, storing it in a database, analysing it and presenting the results through graphs. Another part I am proud of is the interactive menu, because it allows the user to explore the data and add or delete sessions instead of only displaying fixed results.
