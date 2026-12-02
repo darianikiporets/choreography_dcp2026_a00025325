@@ -65,9 +65,6 @@ Python 3.
 | 6 | Delete an existing session |
 | 7 | Exit |
 
-![menu](menu.png)
-
-
 ## How it works?
 1. Data loading
 The program reads the CSV file using csv.DictReader. Each row is checked before being inserted into the database.
