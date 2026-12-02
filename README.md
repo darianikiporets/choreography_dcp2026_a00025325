@@ -33,7 +33,7 @@ The dataset was collected through my personal observations of my choreography pr
 | `music_genre` | TEXT | Genre of music used, or `none` | Recorded based on the music played |
 | `location` | TEXT | Location where the session took place | Recorded after the session |
 | `ideas_created` | INTEGER | Number of new movements or sequences created | Counted using a consistent counting rule |
-| `creativity_rating` | INTEGER | Subjective creativity rating from 1 to 5 | Self-assessed immediately after the session |
+| `creativity_rating` | INTEGER | Subjective creativity rating from 1 to 10 | Self-assessed immediately after the session |
 
 Days without choreography sessions have been recorded in the csv using 'none' values. These records are skipped when the database is loaded because they don't represent actual sessions.
 ## Data Collection Rules
