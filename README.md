@@ -65,7 +65,7 @@ Python 3.
 | 6 | Delete an existing session |
 | 7 | Exit |
 
-![Distribution of creativity ratings](Снимок экрана 2026-12-02 002727.png)
+![Menu](menu.png)
 
 
 ## How it works?
