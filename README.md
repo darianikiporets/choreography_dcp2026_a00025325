@@ -44,8 +44,7 @@ When music is not used, `music_genre` will be recorded as `none`.
 Missing observations will not be invented or reconstructed later.
 Data types, missing values and invalid values will be checked when the data is loaded into the database.
 
-## My data collection process!!!
-As I have already mentioned the dataset was collected through my personal observations of my choreography practice between 24th of October and 1st of December. Each row represents a choreography session or a day when no session took place. The data was recorder manually. 
+## My data collection process
 | Date | Collection notes |
 |---|---|
 | 24 Oct | That day I had dance competitions. I spent so much time dancing, having dance battles, performing, attending dance classes and just having lots of fun. Different music genres were used. I created 28 ideas, which I rated my creativity as 8/10. |
@@ -87,6 +86,10 @@ As I have already mentioned the dataset was collected through my personal observ
 | 29 Nov | I had an 18-minute session at home using TikTok music. I created 4 ideas and rated my creativity 1/10. |
 | 30 Nov | I spent 237 minutes practising hip-hop at F2 Centre. I created 12 ideas and rated my creativity 3/10. |
 | 1 Dec | I had two separate sessions at home. During the first 7-minute session, I practised without music and created 3 ideas, rating my creativity 4/10. Later, I spent another 43 minutes practising with TikTok music and created 5 more ideas. I rated my creativity 2/10. |
+## Reflection on the Data Collection Process
+
+Collecting data over several weeks helped me observe differences between my choreography sessions. I noticed that session duration and the number of ideas created varied considerably depending on the location and type of practice. One challenge was maintaining consistent measurements, particularly when counting new movements and assessing creativity. I used the same counting approach and a 0to 10 rating scale throughout the project. Some days had no choreography sessions, while other days included multiple sessions. I recorded these separately to avoid losing information or combining observations that represented different activities. This process also showed me that collecting personal data requires consistency and honest recording, especially when results do not match expectations.
+
 ## Description of the Project
 The project focuses on collecting and analysing my own choreography practice data.
 The main purpose is to investigate how different factors such as session duration,music,location and day of the week relate to the number of ideas created and my personal creativity ratings.
