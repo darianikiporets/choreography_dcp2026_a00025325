@@ -44,6 +44,49 @@ When music is not used, `music_genre` will be recorded as `none`.
 Missing observations will not be invented or reconstructed later.
 Data types, missing values and invalid values will be checked when the data is loaded into the database.
 
+## My data collection process!!!
+As I have already mentioned the dataset was collected through my personal observations of my choreography practice between 24th of October and 1st of December. Each row represents a choreography session or a day when no session took place. The data was recorder manually. 
+| Date | Collection notes |
+|---|---|
+| 24 Oct | That day I had dance competitions. I spent so much time dancing, having dance battles, performing, attending dance classes and just having lots of fun. Different music genres were used. I created 28 ideas, which I rated my creativity as 8/10. |
+| 25 Oct | I spent 25 minutes practising at home without music. It was a short session, and I created 1 idea. I rated my creativity 2/10. |
+| 26 Oct | I had two separate sessions that day. First, I spent 149 minutes practising at F2 Centre with pop music. I created 14 ideas and rated my creativity 8/10. Later, I had another 15-minute session at home without music, where I created 2 more ideas. I rated that session 3/10. |
+| 27 Oct | I spent 40 minutes practising at home with hip-hop music. I created 4 ideas and rated my creativity 5/10. |
+| 28 Oct | I had two sessions at home. During the first 35-minute session, I practised with hip-hop music and created 4 ideas, rating my creativity 4/10. Later, I spent another 15 minutes practising without music and created 2 additional ideas. I rated that session 3/10. |
+| 29 Oct | I did not have a choreography creation session that day, so there was no data to record. |
+| 30 Oct | I spent 240 minutes practising at F2 Centre with pop music. I created 19 choreography ideas and rated my creativity 9/10. |
+| 31 Oct | I did not have a choreography creation session that day. |
+| 1 Nov | I had a short 15-minute session at home without music. I created 3 ideas and rated my creativity 10/10. |
+| 2 Nov | I spent 145 minutes practising at F2 Centre with pop music. Despite the relatively long session, I created 5 ideas. I rated my creativity 3/10. |
+| 3 Nov | I spent 20 minutes practising at home using TikTok music. I created 2 ideas and rated my creativity 2/10. |
+| 4 Nov | I practised at home for 30 minutes with hip-hop music. I created 1 idea and rated my creativity 4/10. |
+| 5 Nov | I spent 49 minutes practising at home with street music. I created 7 ideas and rated my creativity 6/10. |
+| 6 Nov | I had a 240-minute session at F2 Centre with hip-hop music. I created 3 ideas and rated my creativity 4/10. |
+| 7 Nov | I practised hip-hop at home for 35 minutes. I created 4 ideas and rated my creativity 2/10. |
+| 8 Nov | I had a very short 8-minute session at home without music. I created 3 ideas and rated my creativity 2/10. |
+| 9 Nov | I spent 27 minutes practising at home with hip-hop music. I created 4 ideas and rated my creativity 4/10. |
+| 10 Nov | I spent 93 minutes practising at home with street music. I created 5 ideas and rated my creativity 6/10. |
+| 11 Nov | I practised hip-hop at home for 30 minutes. I created 4 ideas and rated my creativity 6/10. |
+| 12 Nov | I spent 139 minutes practising contemporary dance at home. I created 11 ideas and rated my creativity 6/10. |
+| 13 Nov | I had a 240-minute hip-hop session at F2 Centre. I created 4 ideas and rated my creativity 5/10. |
+| 14 Nov | I spent 450 minutes dancing with hip-hop music at a hotel. Despite spending a very long time dancing, I did not create any new choreography ideas. I rated my creativity 0/10. |
+| 15 Nov | I did not have a choreography creation session that day. |
+| 16 Nov | I spent 240 minutes practising contemporary dance at F2 Centre. I created 6 ideas and rated my creativity 3/10. |
+| 17 Nov | I had a short 13-minute session at home with street music. I created 3 ideas and rated my creativity 3/10. |
+| 18 Nov | I practised hip-hop at home for 35 minutes. I created 3 ideas and rated my creativity 1/10. |
+| 19 Nov | I spent 28 minutes practising at home without music. I worked with contemporary dance movements and created 4 ideas. I rated my creativity 2/10. |
+| 20 Nov | I had a 240-minute contemporary dance session at F2 Centre. I created 15 ideas and rated my creativity 6/10. |
+| 21 Nov | I did not have a choreography creation session that day. |
+| 22 Nov | I spent 40 minutes practising at home using TikTok music. I created 4 ideas and rated my creativity 3/10. |
+| 23 Nov | I spent 245 minutes practising at F2 Centre with mixed music. I managed to create 27 ideas and rated my creativity 9/10. |
+| 24 Nov | I practised contemporary dance at home for 30 minutes. I did not create any new choreography ideas and rated my creativity 0/10. |
+| 25 Nov | I spent 26 minutes practising at home with TikTok music. I created 4 ideas and rated my creativity 3/10. |
+| 26 Nov | I did not have a choreography creation session that day. |
+| 27 Nov | I spent 248 minutes practising hip-hop at F2 Centre. I created 8 ideas and rated my creativity 3/10. |
+| 28 Nov | I did not have a choreography creation session that day. |
+| 29 Nov | I had an 18-minute session at home using TikTok music. I created 4 ideas and rated my creativity 1/10. |
+| 30 Nov | I spent 237 minutes practising hip-hop at F2 Centre. I created 12 ideas and rated my creativity 3/10. |
+| 1 Dec | I had two separate sessions at home. During the first 7-minute session, I practised without music and created 3 ideas, rating my creativity 4/10. Later, I spent another 43 minutes practising with TikTok music and created 5 more ideas. I rated my creativity 2/10. |
 ## Description of the Project
 The project focuses on collecting and analysing my own choreography practice data.
 The main purpose is to investigate how different factors such as session duration,music,location and day of the week relate to the number of ideas created and my personal creativity ratings.
