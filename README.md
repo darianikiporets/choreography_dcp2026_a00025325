@@ -108,6 +108,15 @@ Ideas created and creativity rating (scatter plot).
 Comparison of session counts and average creativity ratings by genre (two bar charts using subplots).
 The graphs can be selected from the interactive menu and are saved as PNG files.
 
+### Charts
+
+![Average creativity rating by genre](choreography_project/chart_genre.png)
+![Ideas created over time](choreography_project/chart_time.png)
+![Average ideas by weekday](choreography_project/chart_weekday.png)
+![Distribution of creativity ratings](choreography_project/chart_rating.png)
+![Ideas and creativity rating](choreography_project/chart_scatter.png)
+![Genre comparison](choreography_project/chart_comparison.png)
+
 ## Findings
 The analysis of the collected observations shows several interesting patterns:
 
