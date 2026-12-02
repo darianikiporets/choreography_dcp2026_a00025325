@@ -47,7 +47,7 @@ Data types, missing values and invalid values will be checked when the data is l
 ## Description of the Project
 The project focuses on collecting and analysing my own choreography practice data.
 The main purpose is to investigate how different factors such as session duration,music,location and day of the week relate to the number of ideas created and my personal creativity ratings.
-Collected data is stored in csv file and loaded into sqlite db using python. sql queries are used to explore the dataset while pandas is used for further analysis. Mathplotlib is used to create graphs that help visualise patterns in the data. The project includes a menu that allows the user to view sessions,search by date, add new sessions, delete existing ones, and display graphs as well.
+Collected data is stored in csv file and loaded into sqlite db using python. sql queries are used to explore the dataset while pandas is used for further analysis. Matplotlib is used to create graphs that help visualise patterns in the data. The project includes a menu that allows the user to view sessions,search by date, add new sessions, delete existing ones, and display graphs as well.
 
 ## Instructions for Use
 #Requirements:
@@ -130,6 +130,18 @@ The analysis of the collected observations shows several interesting patterns:
 5. Duration and ideas. The correlation between duration and ideas created is about 0.56, a moderate positive relationship: longer sessions tend to produce more ideas. It is far from perfect, since 240-minute sessions range from 3 to 27 ideas. Duration and rating are only weakly related (about 0.23), and ideas and rating are more strongly related (about 0.67).
 
 6. Ideas per hour. Home sessions produce more ideas per hour than F2Centre sessions. Averaging the rate per session gives 8.5 at home vs 3.1 at F2Centre. Pooling (total ideas divided by total hours) gives 6.4 vs 3.0. The conclusion is the same, but very short sessions (7 to 15 minutes) inflate the first method.
+# Limitations of the data
+Small sample: 35 sessions in about 5 weeks. Many groups have only 1 to 4 sessions.
+Subjective ratings: creativity was self-assessed, so it may drift over time.
+Outliers: the 360-minute competition day (28 ideas) and the 450-minute hotel session (0 ideas, rating 0) are unlike normal sessions.
+Inconsistent music fields: four rows (1 Nov, 8 Nov, 19 Nov, 1 Dec) have music = no but a genre other than none. 
+Mixed factors: location, duration, genre and weekday overlap, so none of these effects can be separated cleanly.
+Ideas per hour depends on the calculation method (see Findings).
+
+# What I wrote and what I borrowed
+Written by me: all dataset observations, the data collection rules, the project idea and the research questions.
+AI assistance (ChatGPT): reviewing and debugging parts of the Python code, explaining programming concepts and assisted with the README. I reviewed every suggested change and I can explain the final code.
+Libraries: pandas, matplotlib, and Python's built-in sqlite3, csv and datetime modules.
 
 ## What I'm most proud of:
 I am most proud of collecting my own data based on something I regularly do and turning it into a working data analysis project. I also like that the project includes the complete process: collecting observations, validating the data, storing it in a database, analysing it and presenting the results through graphs. Another part I am proud of is the interactive menu, because it allows the user to explore the data and add or delete sessions instead of only displaying fixed results.
