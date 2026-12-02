@@ -64,7 +64,10 @@ Python 3.
 | 5 | Add a new choreography session |
 | 6 | Delete an existing session |
 | 7 | Exit |
-(Снимок экрана 2026-12-02 002727.png)
+
+![Distribution of creativity ratings](Снимок экрана 2026-12-02 002727.png)
+
+
 ## How it works?
 1. Data loading
 The program reads the CSV file using csv.DictReader. Each row is checked before being inserted into the database.
