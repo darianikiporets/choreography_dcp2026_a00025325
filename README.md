@@ -65,7 +65,7 @@ Python 3.
 | 6 | Delete an existing session |
 | 7 | Exit |
 
-![Menu](menu.png)
+![menu](menu.png)
 
 
 ## How it works?
